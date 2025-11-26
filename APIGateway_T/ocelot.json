@@ -1,0 +1,43 @@
+//{
+//  "Routes": [
+//    {
+//      "DownstreamPathTemplate": "/api/Users/{everything}",
+//      "DownstreamScheme": "http",
+//      "DownstreamHostAndPorts": [
+//        {
+//          "Host": "localhost",
+//          "Port": 5001
+//        }
+//      ],
+//      "UpstreamPathTemplate": "/gateway/users/{everything}",
+//      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+
+//      "RateLimitOptions": {
+//        "EnableRateLimiting": true,
+//        "Period": "1m",
+//        "PeriodTimespan": 1,
+//        "Limit": 30
+//      }
+//    },
+//    {
+//      "DownstreamPathTemplate": "/api/Order/{everything}",
+//      "DownstreamScheme": "http",
+//      "DownstreamHostAndPorts": [
+//        {
+//          "Host": "localhost",
+//          "Port": 5002
+//        }
+//      ],
+//      "UpstreamPathTemplate": "/gateway/orders/{everything}",
+//      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+
+//      "RateLimitOptions": {
+//        "EnableRateLimiting": true,
+//        "Period": "1m",
+//        "PeriodTimespan": 1,
+//        "Limit": 50
+//      }
+//    }
+//  ],
+//  "GlobalConfiguration": {}
+//}
